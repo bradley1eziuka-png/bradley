@@ -9,10 +9,37 @@ import {
 import { BUSINESS_PHONE, BUSINESS_PHONE_TEL } from "@/lib/site-config";
 import { SERVICES, type ServiceConfig } from "@/lib/services-data";
 import { SectionHeading } from "./section-heading";
+import { TrustBadges } from "./trust-badges";
 import { ctaButton } from "./buttons";
 
 // Generates a complete service page from a single ServiceConfig so all
 // service pages share one cohesive layout, voice, and visual system.
+// Body copy supports blank-line paragraphs and [text](/path) internal links.
+function RichText({ text, className }: { text: string; className?: string }) {
+  return (
+    <>
+      {text.split("\n\n").map((para) => (
+        <p key={para.slice(0, 32)} className={className}>
+          {para.split(/(\[[^\]]+\]\([^)]+\))/g).map((part, i) => {
+            const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+            return m ? (
+              <a
+                key={i}
+                href={m[2]}
+                className="font-semibold text-accent-deep underline underline-offset-4 transition-colors hover:text-primary"
+              >
+                {m[1]}
+              </a>
+            ) : (
+              part
+            );
+          })}
+        </p>
+      ))}
+    </>
+  );
+}
+
 export function ServicePage({ service }: { service: ServiceConfig }) {
   return (
     <>
@@ -39,11 +66,12 @@ export function ServicePage({ service }: { service: ServiceConfig }) {
             {service.headline ?? service.title}
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/85 sm:text-xl">
-            {service.shortDescription}
+            {service.intro}
           </p>
-          <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <TrustBadges className="mt-6 justify-center" />
+          <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <a href="/#estimate" className={ctaButton({ variant: "accent", size: "lg" })}>
-              Get an Estimate
+              Get a Free Estimate
               <ArrowRight className="size-4" />
             </a>
             <a
@@ -51,19 +79,9 @@ export function ServicePage({ service }: { service: ServiceConfig }) {
               className={ctaButton({ variant: "outlineLight", size: "lg" })}
             >
               <Phone className="size-4" />
-              Call Now
+              Call {BUSINESS_PHONE}
             </a>
           </div>
-          <p className="mt-7 flex items-center justify-center gap-2.5 text-sm font-medium text-white/70">
-            <Phone className="size-4 text-accent" />
-            <span>Or call us at</span>
-            <a
-              href={BUSINESS_PHONE_TEL}
-              className="font-semibold text-white underline-offset-4 transition-colors hover:text-accent hover:underline"
-            >
-              {BUSINESS_PHONE}
-            </a>
-          </p>
         </div>
       </section>
 
@@ -72,12 +90,15 @@ export function ServicePage({ service }: { service: ServiceConfig }) {
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-2 lg:gap-16">
           <div>
             <SectionHeading align="left" eyebrow="The Service" title={service.explanation.title} />
-            <p className="mt-5 text-base leading-relaxed text-muted-foreground sm:text-lg">
-              {service.explanation.body}
-            </p>
+            <div className="mt-5 space-y-4">
+              <RichText
+                text={service.explanation.body}
+                className="text-base leading-relaxed text-muted-foreground sm:text-lg"
+              />
+            </div>
             <div className="mt-8">
               <a href="/#estimate" className={ctaButton({ variant: "solid", size: "md" })}>
-                Get an Estimate
+                Get a Free Estimate
                 <ArrowRight className="size-4" />
               </a>
             </div>
@@ -129,9 +150,9 @@ export function ServicePage({ service }: { service: ServiceConfig }) {
           {service.related.length > 0 && (
             <ul className="mt-10 flex flex-col items-center gap-3 text-center text-[0.95rem] sm:gap-2">
               {service.related.map((rel) => (
-                <li key={rel.key}>
+                <li key={rel.text}>
                   <a
-                    href={SERVICES[rel.key].path}
+                    href={rel.href ?? SERVICES[rel.key!].path}
                     className="font-semibold text-accent-deep underline-offset-4 transition-colors hover:underline"
                   >
                     {rel.text}
@@ -177,8 +198,8 @@ export function ServicePage({ service }: { service: ServiceConfig }) {
         <div className="mx-auto max-w-6xl px-6">
           <SectionHeading
             eyebrow="How It Works"
-            title="A Simple Path to a Fresh New Look"
-            description="Three straightforward steps from first conversation to a beautifully painted space."
+            title={service.processTitle}
+            description={service.processDescription}
           />
           <div className="relative mt-16">
             <div
@@ -212,7 +233,7 @@ export function ServicePage({ service }: { service: ServiceConfig }) {
         <div className="mx-auto max-w-6xl px-6">
           <SectionHeading
             eyebrow="Our Work"
-            title="See the Difference a Fresh Coat Can Make"
+            title={service.galleryTitle ?? "See the Difference a Fresh Coat Can Make"}
             description={
               service.galleryDescription ??
               "Illustrative examples of the colors, finishes, and transformations that make professional painting so impactful."
@@ -264,7 +285,10 @@ export function ServicePage({ service }: { service: ServiceConfig }) {
                 <AccordionTrigger className="py-5 text-left font-display text-base font-semibold tracking-tight text-primary hover:no-underline">
                   {faq.q}
                 </AccordionTrigger>
-                <AccordionContent className="pb-5 text-[0.95rem] leading-relaxed text-muted-foreground">
+                <AccordionContent
+                  forceMount
+                  className="pb-5 text-[0.95rem] leading-relaxed text-muted-foreground"
+                >
                   {faq.a}
                 </AccordionContent>
               </AccordionItem>
@@ -290,11 +314,10 @@ export function ServicePage({ service }: { service: ServiceConfig }) {
         </div>
         <div className="mx-auto max-w-4xl px-6 py-20 text-center sm:py-24 lg:py-28">
           <h2 className="font-display text-balance text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
-            Ready to Give Your Space a Fresh New Look?
+            {service.ctaTitle}
           </h2>
           <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-white/75">
-            Whether you're planning a small refresh or a larger transformation, the first step is a
-            conversation.
+            {service.ctaBody}
           </p>
           <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <a href="/#estimate" className={ctaButton({ variant: "accent", size: "lg" })}>

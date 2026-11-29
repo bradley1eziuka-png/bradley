@@ -14,7 +14,7 @@ export function Services() {
         <SectionHeading
           eyebrow="What We Do"
           title="Painting & Drywall Services in Kalamazoo"
-          description="Interior and exterior painting, plus drywall hanging, patching, and finishing, all from one team."
+          description="Repair, install, finish and paint: one company can handle the wall work and the painting for your home."
         />
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
@@ -43,7 +43,7 @@ export function Services() {
                   href={service.path}
                   className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-deep transition-all hover:gap-2.5"
                 >
-                  Learn More
+                  Explore {service.title}
                   <ArrowRight className="size-4" />
                 </a>
               </div>

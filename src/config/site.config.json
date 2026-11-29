@@ -43,10 +43,10 @@
   },
   "content": {
     "hero": {
-      "eyebrow": "Professional Painters in Kalamazoo, MI",
-      "headline": "Bradley Interior Painting",
+      "eyebrow": "Bradley Interior Painting",
+      "headline": "Professional Painting & Drywall Services in Kalamazoo, MI",
       "tagline": "Beautiful Finishes. Lasting Impressions.",
-      "subheadline": "Professional interior and exterior painting, drywall installation, and drywall repair services in Kalamazoo, Michigan. Family-oriented service, quality workmanship, and free estimates."
+      "subheadline": "Refresh your home with professional interior and exterior painting, drywall repair, and installation. From surface preparation to the final coat, we're here to help."
     },
     "about": {
       "eyebrow": "About Us",
@@ -74,7 +74,7 @@
       },
       {
         "q": "What services do you offer?",
-        "a": "We provide interior painting, exterior painting, drywall hanging, drywall patching, and drywall finishing for homes in Kalamazoo, Michigan."
+        "a": "We provide interior painting, exterior painting, drywall hanging, drywall patching, and drywall finishing for residential projects."
       },
       {
         "q": "Can you repair drywall before painting?",
@@ -90,8 +90,8 @@
   },
   "seo": {
     "siteUrl": "https://www.bradleyintpainting.com",
-    "title": "Painters in Kalamazoo, MI | Bradley Interior Painting",
-    "description": "Painters in Kalamazoo, MI for interior and exterior painting and drywall work. Fully insured, with free estimates and free one-year touch-ups.",
+    "title": "Painting & Drywall in Kalamazoo, MI | Bradley Interior Painting",
+    "description": "Interior and exterior painting plus drywall repair, installation and finishing in Kalamazoo, MI. Fully insured, free estimates, and free one-year touch-ups.",
     "ogImage": "/og-image.jpg",
     "locale": "en_US"
   },

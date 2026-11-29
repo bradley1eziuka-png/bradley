@@ -4,17 +4,19 @@ const STEPS = [
   {
     number: "01",
     title: "Tell Us About Your Project",
-    description: "Share what you're looking to paint and the vision you have in mind.",
+    description:
+      "Share what you'd like painted, repaired, installed or finished, using the form or by phone.",
   },
   {
     number: "02",
-    title: "Discuss the Details",
-    description: "Connect with the team to go over your space, preferences, and next steps.",
+    title: "Get a Free Estimate",
+    description: "We'll talk through the details of your project and give you a free estimate.",
   },
   {
     number: "03",
-    title: "Bring Your Vision to Life",
-    description: "Move forward with a clear plan toward a refreshed, beautifully painted space.",
+    title: "Walls Repaired and Painted",
+    description:
+      "Drywall work and painting can be coordinated through one company, and we offer free one-year touch-ups.",
   },
 ];
 
@@ -24,8 +26,8 @@ export function Process() {
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
           eyebrow="How It Works"
-          title="A Simple Path to a Fresh New Look"
-          description="Three straightforward steps from first conversation to a beautifully painted space."
+          title="How Your Project Works"
+          description="Whether it's painting, drywall, or both, the path from first call to finished walls is straightforward."
         />
 
         <div className="relative mt-16">
