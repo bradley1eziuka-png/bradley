@@ -14,7 +14,7 @@ export function Services() {
         <SectionHeading
           eyebrow="What We Do"
           title="Painting & Drywall Services in Kalamazoo"
-          description="Repair, install, finish and paint: one company can handle the wall work and the painting for your home."
+          description="From interior and exterior house painting to drywall repair, installation and finishing, one company can handle the wall work and the painting."
         />
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">

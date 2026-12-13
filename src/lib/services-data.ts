@@ -77,7 +77,7 @@ const BASE_SERVICES = {
       "Interior painting for walls, ceilings, doors and trim in Kalamazoo, MI. Fully insured, with free estimates and free one-year touch-ups. Call (269) 547-3775.",
     explanation: {
       title: "Painting That Starts With Preparation",
-      body: "A good interior paint job is mostly decided before the first coat. Damage gets repaired, surfaces get prepared, and ceilings, trim and doors are planned along with the walls so the finished room looks consistent.\n\nCommon projects include refreshing one room, repainting several rooms, updating ceilings and trim, and painting after repairs. If a wall needs work first, we also offer [drywall patching](/services/drywall-patching) and [drywall finishing](/services/drywall-finishing), so the repair and the painting can be handled by one company.",
+      body: "A good interior paint job is mostly decided before the first coat. Damage gets repaired, surfaces get prepared, and ceilings, trim and doors are planned along with the walls so the finished room looks consistent.\n\nCommon residential interior painting projects include refreshing one room, repainting several rooms, updating ceilings and trim, and painting after repairs. If a wall needs work first, we also offer [drywall patching](/services/drywall-patching) and [drywall finishing](/services/drywall-finishing), so the repair and the painting can be handled by one company.",
     },
     benefits: [
       {
@@ -157,7 +157,7 @@ const BASE_SERVICES = {
         {
           title: "Walls & Ceilings",
           description:
-            "Fresh, even coverage on walls and ceilings, in one room or throughout your home.",
+            "Interior wall painting with fresh, even coverage on walls and ceilings, in one room or throughout your home.",
         },
         {
           title: "Trim & Doors",
@@ -182,6 +182,7 @@ const BASE_SERVICES = {
         text: "Wall damage before painting? See our drywall repair and patching.",
       },
       { key: "drywallFinishing", text: "Need a smooth surface first? See our drywall finishing." },
+      { key: "exterior", text: "Painting outside too? See our exterior house painting." },
     ],
     galleryDescription:
       "A look at interior painting by our crew: ceilings, trim, and carefully prepared rooms.",
@@ -209,7 +210,7 @@ const BASE_SERVICES = {
       "Exterior house painting in Kalamazoo, MI: siding, trim and porch areas, with careful preparation. Fully insured. Request a free estimate today.",
     explanation: {
       title: "Curb Appeal That Lasts",
-      body: "Exterior painting protects your property and gives it a fresh, well-cared-for appearance. Michigan's seasons put real wear on exterior paint, from sun and rain to snow and temperature swings, and fading, peeling or cracked paint is a sign a surface needs attention.\n\nCleaning, patching and priming before painting help the new paint look its best. Typical projects include repainting siding, refreshing window and door trim, and painting porch areas. Tell us what you'd like painted and we'll talk through the surfaces at your estimate. Looking for work inside too? See our [interior painting](/services/interior-painting).",
+      body: "Residential exterior painting protects your property and gives it a fresh, well-cared-for appearance. Michigan's seasons put real wear on exterior paint, from sun and rain to snow and temperature swings, and fading, peeling or cracked paint is a sign a surface needs attention.\n\nCleaning, patching and priming before painting help the new paint look its best. Typical projects include repainting siding, refreshing window and door trim, and painting porch areas. Tell us what you'd like painted and we'll talk through the surfaces at your estimate. Looking for work inside too? See our [interior painting](/services/interior-painting).",
     },
     benefits: [
       {
@@ -269,6 +270,14 @@ const BASE_SERVICES = {
       {
         q: "What exterior surfaces do you paint?",
         a: "We paint house siding, exterior trim and porch areas. Tell us what you'd like painted and we'll confirm what's possible.",
+      },
+      {
+        q: "What affects how long exterior paint lasts?",
+        a: "Preparation, the paint used, and exposure to sun, moisture and temperature swings all play a part. We'll talk through your home's surfaces and what to expect at your estimate.",
+      },
+      {
+        q: "Do you offer touch-ups after an exterior painting project?",
+        a: "We offer free touch-ups for one year. Ask us about the details when you request your estimate.",
       },
       {
         q: "Do you paint houses in Kalamazoo?",
@@ -333,10 +342,10 @@ const BASE_SERVICES = {
     shortDescription:
       "Drywall installation for residential interior projects, giving your walls and ceilings a solid, smooth starting point.",
     metaDescription:
-      "Drywall installation and hanging in Kalamazoo, MI for renovations, new rooms and replacement sections. Finishing and painting available. Free estimates.",
+      "Drywall hanging and sheetrock installation in Kalamazoo, MI for renovations, new rooms and replacement sections, with finishing and painting available.",
     explanation: {
       title: "A Solid Start for Every Wall",
-      body: "Drywall hanging creates the walls and ceilings every finished room is built on. It comes up in renovations, in new interior spaces, and when damaged sections need to be replaced.\n\nCareful measuring, fitting and fastening matter because gaps and uneven panels show through later. Hanging is the installation stage: [drywall finishing](/services/drywall-finishing) comes next to smooth the seams, and then [interior painting](/services/interior-painting) completes the room.",
+      body: "Drywall hanging, also called drywall installation or sheetrock installation, creates the walls and ceilings every finished room is built on. It comes up in renovations, in new interior spaces, and when damaged sections need to be replaced.\n\nCareful measuring, fitting and fastening matter because gaps and uneven panels show through later. Hanging is the installation stage: [drywall finishing](/services/drywall-finishing) comes next to smooth the seams, and then [interior painting](/services/interior-painting) completes the room.",
     },
     benefits: [
       {
@@ -389,6 +398,10 @@ const BASE_SERVICES = {
       },
     ],
     faqs: [
+      {
+        q: "Is drywall hanging the same as sheetrock installation?",
+        a: 'Yes. Hanging and installation both mean putting drywall panels up, and "Sheetrock" is a brand name many people use to mean drywall in general. We provide drywall hanging for residential interior projects.',
+      },
       {
         q: "What is the difference between drywall hanging and finishing?",
         a: "Hanging is installing the drywall panels. Finishing comes afterward and smooths the seams and fasteners so the walls are ready for primer and paint.",
@@ -451,7 +464,7 @@ const BASE_SERVICES = {
       "Illustrative examples of drywall installation and the smooth, finished walls that follow.",
     galleryNote: "Illustrative stock imagery, not Bradley Interior Painting projects",
     intro:
-      "Planning a renovation, a new interior space or a section that needs replacing? Bradley Interior Painting provides drywall installation and hanging for residential interior projects in Kalamazoo, Michigan, with finishing and painting available from the same company.",
+      "Planning a renovation, a new interior space or a section that needs replacing? Bradley Interior Painting provides drywall installation and hanging, sometimes called sheetrock installation, for residential interior projects in Kalamazoo, Michigan, with finishing and painting available from the same company.",
     processTitle: "From Bare Studs to Hung Drywall",
     processDescription: "Here's what to expect when you ask us about drywall installation.",
     galleryTitle: "Illustrative Drywall Examples",
@@ -470,10 +483,10 @@ const BASE_SERVICES = {
     shortDescription:
       "Repairs for holes, cracks, and damaged drywall, so your walls and ceilings look smooth and whole again.",
     metaDescription:
-      "Drywall repair and patching in Kalamazoo, MI for holes, dents and cracks, with finishing and painting from one company. Free estimates.",
+      "Drywall repair in Kalamazoo, MI: patching holes, dents and cracks, plus wall repair and painting from one company. Free estimates.",
     explanation: {
       title: "Wall Repair and Painting, Handled Together",
-      body: "Holes, dents and surface cracks are common in lived-in homes, and they can make an otherwise nice room look worn. Drywall patching restores the damaged area, finishing smooths it, and paint blends it into the surrounding wall. Because we offer patching, [drywall finishing](/services/drywall-finishing) and [interior painting](/services/interior-painting), you can coordinate wall repair and painting through one company.\n\nIf the damage came from a leak or moisture, the source needs to be fixed first, or the damage can return. Structural concerns should be looked at by a qualified professional before cosmetic repairs.",
+      body: "Holes, dents and surface cracks are common in lived-in homes, and they can make an otherwise nice room look worn. Whether it's a small hole, a dent or a damaged section of drywall, patching restores the area, finishing smooths it, and paint blends it into the surrounding wall. Because we offer patching, [drywall finishing](/services/drywall-finishing) and [interior painting](/services/interior-painting), you can coordinate wall repair and painting through one company.\n\nIf the damage came from a leak or moisture, the source needs to be fixed first, or the damage can return. Structural concerns should be looked at by a qualified professional before cosmetic repairs.",
     },
     benefits: [
       {
@@ -542,6 +555,10 @@ const BASE_SERVICES = {
         a: "Typically the size and number of damaged areas and the type of damage. Request a free estimate for a quote based on your project.",
       },
       {
+        q: "How are walls prepared for painting after a repair?",
+        a: "Once the area is patched and smoothed, it's ready for primer and paint. We can paint the wall too, so the repair blends in. We'll talk through your wall at your estimate.",
+      },
+      {
         q: "Will the repair show after painting?",
         a: "Our goal is a repair that blends into the wall. Drywall patching, finishing and painting all come from one team so the result looks consistent.",
       },
@@ -557,21 +574,23 @@ const BASE_SERVICES = {
       description: "Common repairs that make a room look worn, and what we do about them.",
       items: [
         {
-          title: "Holes and Dents",
-          description: "Repairs for holes from doorknobs and hardware, dents, and everyday wear.",
+          title: "Drywall Hole Repair",
+          description: "Repairs for holes from doorknobs, hardware and everyday wear.",
         },
         {
-          title: "Surface Cracks",
-          description: "Repairs for nonstructural cracks along seams and in walls and ceilings.",
+          title: "Dents and Surface Cracks",
+          description:
+            "Repairs for dents and nonstructural cracks along seams and in walls and ceilings.",
         },
         {
-          title: "Damaged Drywall",
+          title: "Damaged Drywall Repair",
           description:
             "Repairs for damaged areas, including damage from earlier projects once the cause has been resolved.",
         },
         {
-          title: "Paint-Ready Surfaces",
-          description: "Repairs are finished smooth so they blend in once painted.",
+          title: "Wall Preparation Before Painting",
+          description:
+            "Repaired areas are finished smooth, so the wall is ready for primer and paint.",
         },
       ],
     },
@@ -602,10 +621,10 @@ const BASE_SERVICES = {
     shortDescription:
       "Prepare drywall surfaces for a smooth, paint-ready finish that sets up the final coat of color.",
     metaDescription:
-      "Drywall finishing in Kalamazoo, MI: seams and fasteners finished and smoothed so walls are ready for primer and paint. Free estimates.",
+      "Drywall finishing in Kalamazoo, MI: taping, mudding and sanding seams and fasteners so walls are ready for primer and paint. Free estimates.",
     explanation: {
       title: "The Smooth Finish Under the Paint",
-      body: "Finishing is the step between installed drywall and a painted wall. Seams and fasteners are covered and smoothed so the surface looks flat and even once the color goes on, which is what separates a wall that looks good from one that looks right.\n\nThe three services fit together: [drywall hanging](/services/drywall-hanging) installs the panels, [drywall patching](/services/drywall-patching) repairs damage, and finishing smooths the surface for paint. When you're ready for color, we also offer [interior painting](/services/interior-painting).",
+      body: "Finishing, often called drywall taping and mudding, is the step between installed drywall and a painted wall. Seams and fasteners are covered and smoothed so the surface looks flat and even once the color goes on, which is what separates a wall that looks good from one that looks right.\n\nThe three services fit together: [drywall hanging](/services/drywall-hanging) installs the panels, [drywall patching](/services/drywall-patching) repairs damage, and finishing smooths the surface for paint. When you're ready for color, we also offer [interior painting](/services/interior-painting).",
     },
     benefits: [
       {
