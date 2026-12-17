@@ -20,10 +20,12 @@ export type GoogleReview = {
 };
 
 export const GOOGLE_REVIEWS_CONFIG = {
-  // e.g. 5.0 — the overall Google rating, verified on the Business Profile.
-  rating: null as number | null,
-  // e.g. 12 — the total number of Google reviews, verified on the profile.
-  reviewCount: null as number | null,
+  // Overall Google rating. Set to 5.0 from the five 5-star Google ratings the owner
+  // supplied (Kris Beaver, Kelly Hansen, Michelle Mayer, Amanda Norris, Kymeir
+  // Bradley). Not yet checked against the live Business Profile: update if it differs.
+  rating: 5 as number | null,
+  // Total Google reviews: the five ratings above. Update if the profile shows more.
+  reviewCount: 5 as number | null,
   // The public Google Business Profile / reviews link (https://g.page/... or
   // https://www.google.com/maps/place/...). Leave empty until confirmed.
   profileUrl: "",
