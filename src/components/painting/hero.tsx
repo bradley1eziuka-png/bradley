@@ -4,6 +4,7 @@ import { BUSINESS_PHONE, BUSINESS_PHONE_TEL, COPY } from "@/lib/site-config";
 import { IMAGES } from "@/lib/site-images";
 import { ctaButton } from "./buttons";
 import { EstimateFormCard } from "./estimate-form";
+import { GoogleBadge } from "./google-badge";
 import { TrustBadges } from "./trust-badges";
 
 // Two-column hero: business name + tagline + description + CTAs on the left,
@@ -35,6 +36,8 @@ export function Hero() {
               <span className="h-1.5 w-1.5 rounded-full bg-accent" />
               {COPY.hero.eyebrow}
             </p>
+
+            <GoogleBadge />
 
             <h1 className="font-display text-balance text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-[3.25rem]">
               {COPY.hero.headline}

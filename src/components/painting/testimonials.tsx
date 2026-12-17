@@ -3,6 +3,7 @@ import { Play, Quote } from "lucide-react";
 
 import { COPY } from "@/lib/site-config";
 import { TESTIMONIAL_VIDEOS, type TestimonialVideo } from "@/lib/work-media";
+import { GoogleReviews } from "./google-reviews";
 import { SectionHeading } from "./section-heading";
 
 // One customer video. Only the poster image is loaded up front; the video file
@@ -84,10 +85,18 @@ export function Testimonials() {
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
           light
-          eyebrow="Customer Reviews"
-          title="Hear From Our Customers"
-          description="See what homeowners have to say about working with Bradley Interior Painting."
+          eyebrow="CUSTOMER REVIEWS"
+          title="See What Our Customers Are Saying"
+          description="Discover why homeowners in Kalamazoo and the surrounding communities trust Bradley Interior Painting for their painting and drywall projects."
         />
+
+        <GoogleReviews />
+
+        {videos.length > 0 && (
+          <h3 className="mt-20 text-center font-display text-2xl font-semibold tracking-tight text-white">
+            Hear From Our Customers
+          </h3>
+        )}
 
         {videos.length > 0 && (
           // Phones: swipeable row (scroll-snap). Tablet and up: grid.
